@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up Form</title>
+</head>
+<body>
+
+<h2>Sign Up</h2>
+
+<form action="#" method="post" novalidate>
+
+    <fieldset>
+        <legend>Personal Info</legend>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="name" required minlength="3" maxlength="30"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required autocomplete="email"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" required minlength="8"><br><br>
+
+        <label>Phone:</label><br>
+        <input type="tel" name="phone" placeholder="Enter your phone"><br><br>
+
+        <label>Website:</label><br>
+        <input type="url" name="website"><br><br>
+
+        <label>Birth Date:</label><br>
+        <input type="date" name="birth" min="1990-01-01" max="2010-12-31"><br><br>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Other Info</legend>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male<br>
+        <input type="radio" name="gender" value="female"> Female<br>
+        <input type="radio" name="gender" value="other"> Other<br><br>
+
+        <input type="checkbox" name="newsletter">
+        <label>Subscribe to newsletter</label><br><br>
+
+        <label>Country:</label><br>
+        <select name="country">
+            <option>Egypt</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>Germany</option>
+        </select><br><br>
+
+        <label>Favorite Language:</label><br>
+        <input list="languages" name="language">
+        <datalist id="languages">
+            <option value="HTML">
+            <option value="CSS">
+            <option value="JavaScript">
+            <option value="Python">
+        </datalist><br><br>
+
+    </fieldset>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
